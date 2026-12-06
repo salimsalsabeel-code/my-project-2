@@ -3,6 +3,31 @@
   "name": "Njan ente oru incomplete project ile",
   "createdAt": "2026-12-06T12:39:30.536Z",
   "filename": "408feb6d-c2d0-4bc8-aa3b-b9fde89c0cdf.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "3f518668-d572-47b5-81ba-aa4da9aee007",
+      "role": "user",
+      "content": "Njan ente oru incomplete project ile code ivide share cheyyatte ?",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T12:40:05.157Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "35d2e31e-d5de-488c-baff-0e02643509b0",
+      "role": "agent",
+      "content": "Athe, theerchayayum share cheyyam! Ningalude code ivide paste cheyyuo allel upload cheyyuo cheyyam. \n\nAthil enthu help aanu vendathu (finish cheyyan, bugs fix cheyyan, new features add cheyyan, allel review cheyyan) ennum koodi parayane!",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "3f518668-d572-47b5-81ba-aa4da9aee007",
+      "created_at": "2026-12-06T12:40:17.441Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
